@@ -6,14 +6,14 @@
 
 **أداة احترافية لنسخ مواقع الويب الحديثة وحفظها محلياً على جهازك**
 
-[![Version](https://img.shields.io/badge/Version-2.0.0-D4AF37?style=for-the-badge)](https://github.com/yazid900/YrTech-SiteCopier/releases/latest)
+[![Version](https://img.shields.io/badge/Version-2.0.1-D4AF37?style=for-the-badge)](https://github.com/yazid900/YrTech-SiteCopier/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows-1f1f1f?style=for-the-badge)](https://github.com/yazid900/YrTech-SiteCopier/releases/latest)
 [![Built With](https://img.shields.io/badge/Built%20With-.NET%208%20%2B%20WPF-2b2b2b?style=for-the-badge)](https://dotnet.microsoft.com/)
 [![Developer](https://img.shields.io/badge/Developer-YrTech-D4AF37?style=for-the-badge)](https://github.com/yazid900)
 
 <br/>
 
-<a href="https://github.com/yazid900/YrTech-SiteCopier/releases/download/v2.0.0/YrTech-SiteCopier-Setup-v2.0.0.exe">
+<a href="https://github.com/yazid900/YrTech-SiteCopier/releases/download/v2.0.1/YrTech-SiteCopier-Setup-v2.0.1.exe">
   <img src="https://img.shields.io/badge/⬇_Download_Installer-Windows_Setup-D4AF37?style=for-the-badge&labelColor=1a1a1a" alt="Download Installer" />
 </a>
 
@@ -30,7 +30,7 @@
 ## 📥 التحميل
 
 - **التحميل المباشر (Installer):**  
-  https://github.com/yazid900/YrTech-SiteCopier/releases/download/v2.0.0/YrTech-SiteCopier-Setup-v2.0.0.exe
+  https://github.com/yazid900/YrTech-SiteCopier/releases/download/v2.0.1/YrTech-SiteCopier-Setup-v2.0.1.exe
 
 - **صفحة الإصدارات:**  
   https://github.com/yazid900/YrTech-SiteCopier/releases/latest
@@ -107,3 +107,4 @@ Desktop\YrTech_SiteCopier\<site>_<timestamp>\
 <div align="center">
   <sub>Developed with ❤️ by <b>YrTech</b></sub>
 </div>
+
